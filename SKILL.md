@@ -82,6 +82,7 @@ Worker loop:
 
 - Prefer normal APIs, CLI commands, browser automation, or app-specific tooling when they exist and are reliable.
 - For browser or website tasks, default to the already signed-in Microsoft Edge session first. Only switch to another browser if Edge is unavailable, the site is incompatible, or the user explicitly asks for a different browser.
+- For Bilibili upload tasks on this machine, prefer Microsoft Edge stable when login state is required; do not silently switch to Edge Dev unless the user explicitly says the signed-in session is there.
 - For live Windows UI control, apply the mandatory delegation gate before any screenshot, image inspection, or `scripts/ui_control.py` call.
 - Use `scripts/ui_control.py` for fast local Windows control: hotkeys, text paste/type, mouse click, drag, scroll, screenshots, clipboard, window activation, pixel checks, image matching, and action plans.
 - Default to the fastest reliable path. When the target and intended input are already known, prefer hotkeys, global search, clipboard paste, and batched `plan` actions; add screenshot verification only when state is uncertain, an action could misfire, or the step is high-risk.
