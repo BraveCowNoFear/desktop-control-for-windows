@@ -83,4 +83,4 @@ This project was migrated from the local desktop-control patterns in ClawHub `br
 
 ## License
 
-MIT-0. See `LICENSE`.
+[MIT + NO CLAUDE (MITNC-1.0)](./LICENSE)

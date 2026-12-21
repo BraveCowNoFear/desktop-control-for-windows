@@ -83,4 +83,4 @@ Siri 风格状态边框的用法是：UI worker 接管屏幕时执行 `python sc
 
 ## 许可证
 
-MIT-0，见 `LICENSE`。
+[MIT + NO CLAUDE (MITNC-1.0)](./LICENSE)
